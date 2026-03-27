@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Menon | AI & Web Developer</title>
+    <!-- Use Archivo Black for massive headings, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-box"></div>
+                AM.
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="btn-nav">Contact Us</a>
+        </nav>
+
+        <div class="hero-grid">
+            <div class="hero-left">
+                <h1 class="massive-text">ADITYA<br>MENON</h1>
+                <div class="hero-desc">
+                    <p>Welcome to my portfolio. I'm a final-year AI & Web Developer blending artificial intelligence with dynamic real-world solutions that pack a punch!</p>
+                    <a href="#projects" class="btn-lime">Start Now</a>
+                </div>
+            </div>
+            
+            <!-- Overlapping Central Image Card -->
+            <div class="hero-image-wrapper">
+                <div class="hero-image-card">
+                    <div class="card-tabs">
+                        <span class="active">Creative</span>
+                        <span>Developer</span>
+                    </div>
+                    <img src="assets/image.png" alt="Aditya Menon">
+                    <div class="side-icons">
+                        <div class="s-icon purple-bg">AI</div>
+                        <div class="s-icon lime-bg">WD</div>
+                        <div class="s-icon pink-bg">ML</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="stat-block">
+                    <h2>800+</h2>
+                    <p>Hours<br>Coding</p>
+                </div>
+                <div class="stat-block">
+                    <h2>10k+</h2>
+                    <p>Lines of<br>Code</p>
+                </div>
+                <div class="stat-block">
+                    <h2>20+</h2>
+                    <p>Tools<br>Mastered</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Banner -->
+    <section class="marquee-section">
+        <div class="marquee">
+            <span>Python &nbsp;&nbsp;&nbsp; ReactJS &nbsp;&nbsp;&nbsp; Machine Learning &nbsp;&nbsp;&nbsp; Next.js &nbsp;&nbsp;&nbsp; C/Java &nbsp;&nbsp;&nbsp; Power BI &nbsp;&nbsp;&nbsp;</span>
+            <span>Python &nbsp;&nbsp;&nbsp; ReactJS &nbsp;&nbsp;&nbsp; Machine Learning &nbsp;&nbsp;&nbsp; Next.js &nbsp;&nbsp;&nbsp; C/Java &nbsp;&nbsp;&nbsp; Power BI &nbsp;&nbsp;&nbsp;</span>
+        </div>
+    </section>
+
+    <!-- Main Content Divider Structure -->
+    <div class="main-split">
+        <!-- Left Side: About -->
+        <div class="about-side" id="about">
+            <h1 class="massive-text blue-text">About<br>Aditya</h1>
+            
+            <div class="about-grid">
+                <div class="about-image-card">
+                    <img src="assets/image.png" alt="Aditya Portrait">
+                </div>
+                <div class="about-text-content">
+                    <span class="context-label">Who?</span>
+                    <a href="#contact" class="btn-outline">Learn More</a>
+                    <p class="highlight-p">I am a final-year Bachelor of Engineering student in Artificial Intelligence at Sri Venkateshwara College, Bengaluru.</p>
+                    <p>I possess a strong foundation in machine learning, data analytics, and algorithm design. Quick learner with a strong analytical mindset—I'm not your average developer. With a dash of fun and a whole lot of expertise, I'm here to build intelligent applications.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side: Services / Projects -->
+        <div class="services-side" id="projects">
+            <h1 class="massive-text blue-text right-align">Aditya<br>Projects</h1>
+            
+            <p class="service-desc">Launching your ideas into the stratosphere with robust code and AI integrations that stop the scroll.</p>
+            
+            <h3 class="sub-heading">My Creations</h3>
+
+            <div class="project-cards">
+                <!-- Card 1 -->
+                <div class="p-card project-clickable" data-title="Blockchain Certification" data-desc="A secure, tamper-proof system to verify the authenticity of academic certificates using decentralized technology, eliminating dependency on centralized systems." data-link="https://github.com/Adi-mn/BlockchainBasedCertificationSystem">
+                    <div class="p-card-bg pink-scribble"></div>
+                    <img src="assets/blockchain_cert.png" alt="Blockchain Certification" class="p-img">
+                    <div class="p-caption">Blockchain Systems</div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-card type-2 project-clickable" data-title="Genforge Platform" data-desc="Blockchain-based CRISPR data management platform using Aptos, Next.js, and smart contracts for secure biological data tracking." data-link="https://github.com/Adi-mn/Genforge">
+                    <div class="p-card-bg blue-slash"></div>
+                    <img src="assets/genforge.png" alt="Genforge" class="p-img">
+                    <div class="p-caption">Genforge platform</div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-card type-3 project-clickable" data-title="Blood Bank App & Meditation" data-desc="Developed systems to streamline operations, tracking, and mindfulness. Built robust frontends and logical backends." data-link="https://github.com/Adi-mn">
+                    <div class="p-card-bg yellow-check"></div>
+                    <img src="assets/blood_bank.png" alt="Blood Bank" class="p-img">
+                    <div class="p-caption">Blood Bank App</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Experience Section (Bottom Indigo Block) -->
+    <section class="experience-section" id="experience">
+        <div class="exp-container">
+            <div class="exp-left">
+                <h1 class="massive-text lime-text">Sk<br>ills</h1>
+            </div>
+            
+            <div class="exp-right">
+                <span class="context-label lime-text">Why</span>
+                <p class="exp-desc">Check out some of the technologies and experiences I have gathered over the years. Warning: may cause serious FOMO.</p>
+                <a href="#contact" class="btn-outline-lime">Discover More</a>
+            </div>
+        </div>
+
+        <div class="exp-cards-row">
+            <div class="exp-card">
+                <div class="paper-texture">
+                    <h4>Kridely HRMS Internship</h4>
+                    <p>Assisted clients with payroll queries and software troubleshooting. Managed accurate records over 4 months.</p>
+                </div>
+            </div>
+            <div class="exp-card">
+                <div class="bold-colorful">
+                    <img src="assets/meditation.png" alt="Meditation App">
+                    <h4>Certifications</h4>
+                    <p>Frontend Web Dev (Infosys), AI Fundamentals (Great Learning).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <h1 class="massive-text blue-text">Contact<br>Me</h1>
+            <div class="contact-form-glass">
+                <p>Let's collaborate! Send me an email directly below.</p>
+                <form action="https://formsubmit.co/adityamenon520@gmail.com" method="POST">
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_subject" value="New Portfolio Inquiry!">
+                    <!-- Optional: Redirect after submission. For now it goes to formsubmit thank you page -->
+                    
+                    <div class="form-group">
+                        <label for="c-email">Your Email</label>
+                        <input type="email" id="c-email" name="email" placeholder="example@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="c-subject">Subject</label>
+                        <input type="text" id="c-subject" name="subject" placeholder="Project Inquiry" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="c-body">Message</label>
+                        <textarea id="c-body" name="message" rows="4" placeholder="Hello Aditya, I wanted to discuss..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-lime btn-submit">Send Email</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Background -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content neo-modal">
+            <span class="close-btn">&times;</span>
+            <h2 id="modalTitle" class="blue-text">Title</h2>
+            <p id="modalDesc">Description goes here.</p>
+            <a id="modalLink" href="#" target="_blank" class="btn-lime">View on GitHub</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

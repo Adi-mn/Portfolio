@@ -1,0 +1,43 @@
+Aditya Menon
+Phone: 8789280410
+Email: adityamenon520@gmail.com
+LinkedIn: https://www.linkedin.com/in/aditya-menon-115027252
+Bengaluru, Karnataka
+Summary
+Final year Bachelor of Engineering student in Artificial Intelligence with strong knowledge of machine learn-
+ing, data analytics, and algorithm design. Skilled in applying AI concepts to solve real world problems and
+developing intelligent solutions. Quick learner with strong analytical mindset and passion for AI driven projects.
+Technical Skills
+Programming Languages:C, Java, Python (Beginner-Intermediate)
+Web Development:HTML, CSS, JavaScript
+Tools:CodeBlocks, VS Code, Power BI, Tableau, MS Word, MS Excel
+Concepts:Data Visualization, Customer Handling, Document Management, Team Collaboration
+Languages Known:Hindi, English, Bengali
+Projects
+Blood Bank Management SystemAug 2024 – Dec 2024
+•Developed a software application to streamline blood bank operations including donor management,
+inventory tracking, blood testing, and transfusion management.
+•Designed the system to improve efficiency and enhance overall blood bank management processes.
+Blockchain Based Certification SystemApr 2025 – Present
+•Developed a blockchain based system to verify authenticity of academic certificates.
+•Implemented tamper proof storage of certificates to prevent document fraud.
+•Eliminates dependency on centralized verification systems and improves trust.
+Certifications and Achievements
+•Front End Web Development – Infosys Springboard (May 2025)
+•Artificial Intelligence Fundamentals – Great Learning (May 2024)
+•Python for Machine Learning – Great Learning (Jan 2024)
+•Power BI Workshop – Sri Venkateshwara College of Engineering
+•Second Prize – Smart City Presentation Contest
+Internship
+Kridely HRMS and Payroll Software(in office) 4 Months
+•Assisted clients through calls and emails with day to day payroll related queries.
+•Guided customers step by step to resolve system issues.
+•Maintained accurate records and coordinated with internal teams.
+Education
+Sri Venkateshwara College of Engineering, Bengaluru
+B.E Computer Science (Artificial Intelligence) 2022 – 2026
+St Joseph’s Convent High School, Jharkhand
+ICSE Board
+Class XII: 72%
+Class X: 82%
+1
